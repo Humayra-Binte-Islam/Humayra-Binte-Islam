@@ -2,8 +2,6 @@
 
 <img src="https://raw.githubusercontent.com/Humayra-Binte-Islam/Humayra-Binte-Islam/main/assets/profile/hero.svg" width="100%" alt="Burgundy profile hero"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Georgia&weight=500&size=21&duration=2800&pause=900&color=E8B5CA&center=true&vCenter=true&width=650&height=45&lines=Computer+Science+%26+Engineering+Student;Exploring+Computer+Science;Learning+Today%2C+Building+Tomorrow" alt="Introduction"/>
-
 <img src="https://komarev.com/ghpvc/?username=Humayra-Binte-Islam&label=PROFILE+VISITORS&color=702D4C&style=for-the-badge" alt="Profile visitors"/>
 
 </div>
