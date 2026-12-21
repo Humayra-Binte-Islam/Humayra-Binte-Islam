@@ -1,11 +1,77 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="330" viewBox="0 0 1100 330">
-<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#1B0D17"/><stop offset=".55" stop-color="#482038"/><stop offset="1" stop-color="#783A59"/></linearGradient><linearGradient id="shine"><stop stop-color="#F6C5D8"/><stop offset="1" stop-color="#C8759A"/></linearGradient></defs>
-<rect width="1100" height="330" rx="24" fill="url(#bg)"/><circle cx="930" cy="65" r="125" fill="#A95B7C" opacity=".13"/><circle cx="1020" cy="260" r="170" fill="#E9A9C2" opacity=".08"/>
-<path d="M40 34h1020" stroke="#E9A9C2" opacity=".35"/><text x="72" y="105" fill="#E9A9C2" font-family="Arial" font-size="17" letter-spacing="5">COMPUTER SCIENCE &amp; ENGINEERING</text>
-<text x="68" y="174" fill="#FFF0F5" font-family="Georgia,serif" font-size="53" font-weight="bold">Humayra Binte Islam</text>
-<text x="72" y="216" fill="#F1C4D5" font-family="Arial" font-size="23">CSE Student · East West University</text>
-<rect x="72" y="248" width="320" height="2" rx="1" fill="url(#shine)"/><text x="72" y="281" fill="#F8DDE7" font-family="Arial" font-size="16" letter-spacing="2">LEARNING  ·  BUILDING  ·  GROWING</text>
-<!-- stylized girl programmer -->
-<circle cx="884" cy="119" r="55" fill="#E8AFC3"/><path d="M829 119q-8-72 57-78 67 8 61 85l-18-27q-30 12-75-4l-17 24z" fill="#26121F"/><path d="M842 145q42 24 84-1l27 86H815z" fill="#C8759A"/><path d="M852 122q12-8 23 0M895 122q12-8 23 0" stroke="#4A2337" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M870 147q17 14 34 0" stroke="#9A4568" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M823 228h132l38 48H785z" fill="#F1C4D5"/><rect x="843" y="232" width="92" height="57" rx="7" fill="#25131F" stroke="#E8AFC3" stroke-width="4"/><path d="M856 251h30m-30 10h48m-48 10h37" stroke="#E8AFC3" stroke-width="3" stroke-linecap="round"/>
-<path d="M1000 92l9 18 20 3-15 14 4 20-18-10-18 10 4-20-15-14 20-3z" fill="#E8AFC3" opacity=".8"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390" role="img" aria-labelledby="title desc">
+<title id="title">Humayra Binte Islam | CSE Student</title>
+<desc id="desc">A burgundy illustrated workspace with a girl programmer using a laptop, glowing code symbols, orbiting rings and softly animated particles.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#170B13"/><stop offset=".48" stop-color="#35172A"/><stop offset="1" stop-color="#682D4B"/></linearGradient>
+  <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F0B8CE"/><stop offset="1" stop-color="#B75D86"/></linearGradient>
+  <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#251321"/><stop offset="1" stop-color="#48243A"/></linearGradient>
+  <radialGradient id="glow"><stop stop-color="#E9A8C3" stop-opacity=".3"/><stop offset="1" stop-color="#E9A8C3" stop-opacity="0"/></radialGradient>
+  <filter id="soft"><feGaussianBlur stdDeviation="12"/></filter>
+  <style>
+    .float{animation:float 5s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+    .float2{animation:float 6.5s ease-in-out -2s infinite;transform-box:fill-box;transform-origin:center}
+    .orbit{animation:spin 22s linear infinite;transform-origin:935px 174px}
+    .orbit2{animation:spin 16s linear infinite reverse;transform-origin:935px 174px}
+    .twinkle{animation:twinkle 2.8s ease-in-out infinite}
+    .twinkle2{animation:twinkle 3.6s ease-in-out -1.5s infinite}
+    .blink{animation:blink 1.1s steps(2,end) infinite}
+    @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+    @keyframes spin{to{transform:rotate(360deg)}}
+    @keyframes twinkle{0%,100%{opacity:.25}50%{opacity:1}}
+    @keyframes blink{50%{opacity:0}}
+    @media(prefers-reduced-motion:reduce){.float,.float2,.orbit,.orbit2,.twinkle,.twinkle2,.blink{animation:none}}
+  </style>
+</defs>
+<rect width="1200" height="390" rx="26" fill="url(#bg)"/>
+<circle cx="935" cy="174" r="205" fill="url(#glow)"/>
+<path d="M34 34h1132" stroke="#E9A8C3" stroke-opacity=".34"/>
+<path d="M34 356h1132" stroke="#E9A8C3" stroke-opacity=".2"/>
+<g opacity=".18" fill="none" stroke="#F1C8D8"><path d="M0 300Q260 190 490 330T980 290T1300 300"/><path d="M0 320Q260 210 490 350T980 310T1300 320"/></g>
+<g class="twinkle" fill="#F4C8D9"><circle cx="725" cy="75" r="3"/><circle cx="1080" cy="76" r="4"/><circle cx="1125" cy="265" r="3"/><circle cx="690" cy="280" r="2.5"/></g>
+<g class="twinkle2" fill="#D987AA"><circle cx="790" cy="315" r="4"/><circle cx="1030" cy="42" r="2.5"/><circle cx="1150" cy="160" r="2.5"/></g>
+<text x="70" y="91" fill="#E9A8C3" font-family="Arial,sans-serif" font-size="15" letter-spacing="5">CODE  ·  CURIOSITY  ·  CREATION</text>
+<text x="66" y="169" fill="#FFF1F6" font-family="Georgia,serif" font-size="55" font-weight="bold">Humayra Binte Islam</text>
+<text x="70" y="214" fill="#F2C9D9" font-family="Arial,sans-serif" font-size="23">CSE undergraduate  ·  East West University</text>
+<path d="M70 244h330" stroke="url(#panel)" stroke-width="3" stroke-linecap="round"/>
+<text x="70" y="283" fill="#F8E1E9" font-family="Arial,sans-serif" font-size="18" letter-spacing="1.2">Curious mind. Practical projects. One line at a time.</text>
+<g class="float" fill="#F2C2D5" font-family="monospace" font-size="20" opacity=".85"><text x="685" y="130">&lt;/&gt;</text><text x="1090" y="116">{ }</text></g>
+<g class="float2" fill="#E9A8C3" font-family="monospace" font-size="18" opacity=".8"><text x="735" y="320">0101</text><text x="1085" y="320">#include</text></g>
+<!-- orbiting accents -->
+<g class="orbit" fill="none" stroke="#E9A8C3" stroke-opacity=".65"><ellipse cx="935" cy="174" rx="184" ry="92" stroke-width="1.4"/><circle cx="1118" cy="174" r="5" fill="#F6D8E4" stroke="none"/></g>
+<g class="orbit2" fill="none" stroke="#D987AA" stroke-opacity=".55"><ellipse cx="935" cy="174" rx="150" ry="122" stroke-width="1.2" stroke-dasharray="5 10"/><circle cx="935" cy="52" r="4" fill="#F6D8E4" stroke="none"/></g>
+<!-- girl programmer illustration -->
+<g>
+  <!-- hair behind head -->
+  <path d="M840 117Q817 55 880 42Q957 27 981 94L970 207Q953 252 916 254L846 216Z" fill="#24121F"/>
+  <!-- neck and face -->
+  <path d="M886 177h48v48q-23 25-48 0z" fill="#E7A9B8"/>
+  <ellipse cx="908" cy="128" rx="59" ry="72" fill="#F0C1B7"/>
+  <!-- hair fringe -->
+  <path d="M850 129Q834 48 908 47Q974 49 970 123Q946 96 918 93Q892 124 850 129Z" fill="#2A1422"/>
+  <path d="M853 115Q838 160 855 197Q821 180 825 133Q824 75 872 55Z" fill="#2A1422"/>
+  <path d="M960 113Q981 162 954 204Q984 191 991 148Q995 94 963 69Z" fill="#2A1422"/>
+  <!-- face details -->
+  <path d="M882 137q10-7 19 0m25 0q10-7 19 0" fill="none" stroke="#613448" stroke-width="3" stroke-linecap="round"/>
+  <path d="M908 145l-4 15 9 2" fill="none" stroke="#C17D83" stroke-width="2" stroke-linecap="round"/>
+  <path d="M895 174q14 11 28 0" fill="none" stroke="#A94D6D" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="871" cy="163" r="7" fill="#E99AAE" opacity=".55"/><circle cx="947" cy="163" r="7" fill="#E99AAE" opacity=".55"/>
+  <!-- headphones -->
+  <path d="M846 128a62 62 0 0 1 124 0" fill="none" stroke="#D98BA9" stroke-width="8" stroke-linecap="round"/>
+  <rect x="839" y="121" width="17" height="38" rx="8" fill="#E9A8C3"/><rect x="960" y="121" width="17" height="38" rx="8" fill="#E9A8C3"/>
+  <!-- sweater -->
+  <path d="M874 214Q908 236 944 214Q976 229 990 292H826Q840 230 874 214Z" fill="#B95F86"/>
+  <path d="M886 222q22 18 44 0" fill="none" stroke="#F1C5D7" stroke-width="3" opacity=".7"/>
+  <!-- sleeves and hands -->
+  <path d="M842 243L804 286l35 20 44-52M970 243l35 43-35 19-40-51" fill="#C87598"/>
+  <path d="M842 299q14-17 29-7l18 12-11 10-34-3zM970 299q-14-17-29-7l-18 12 11 10 34-3z" fill="#F0C1B7"/>
+</g>
+<!-- laptop foreground -->
+<g>
+  <path d="M817 264h187l25 69H790z" fill="#E8B4CA" stroke="#F7DDE7" stroke-width="2"/>
+  <path d="M837 269h147l15 50H820z" fill="url(#screen)" stroke="#F7DDE7" stroke-width="3"/>
+  <path d="M854 285h47m-47 10h74m-74 10h53" stroke="#E8A8C2" stroke-width="3" stroke-linecap="round"/>
+  <path d="M914 285h20" stroke="#D987AA" stroke-width="3" stroke-linecap="round" class="blink"/>
+  <path d="M790 333h239q-8 13-23 13H811q-14 0-21-13z" fill="#F4D6E2"/>
+</g>
+<g class="float"><path d="M1050 210l7 14 15 2-11 10 3 15-14-7-13 7 3-15-11-10 15-2z" fill="#F3C7D8" opacity=".85"/></g>
 </svg>
