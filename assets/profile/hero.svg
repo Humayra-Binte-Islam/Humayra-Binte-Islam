@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="330" viewBox="0 0 1100 330">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#1B0D17"/><stop offset=".55" stop-color="#482038"/><stop offset="1" stop-color="#783A59"/></linearGradient><linearGradient id="shine"><stop stop-color="#F6C5D8"/><stop offset="1" stop-color="#C8759A"/></linearGradient></defs>
+<rect width="1100" height="330" rx="24" fill="url(#bg)"/><circle cx="930" cy="65" r="125" fill="#A95B7C" opacity=".13"/><circle cx="1020" cy="260" r="170" fill="#E9A9C2" opacity=".08"/>
+<path d="M40 34h1020" stroke="#E9A9C2" opacity=".35"/><text x="72" y="105" fill="#E9A9C2" font-family="Arial" font-size="17" letter-spacing="5">COMPUTER SCIENCE &amp; ENGINEERING</text>
+<text x="68" y="174" fill="#FFF0F5" font-family="Georgia,serif" font-size="53" font-weight="bold">Humayra Binte Islam</text>
+<text x="72" y="216" fill="#F1C4D5" font-family="Arial" font-size="23">CSE Student · East West University</text>
+<rect x="72" y="248" width="320" height="2" rx="1" fill="url(#shine)"/><text x="72" y="281" fill="#F8DDE7" font-family="Arial" font-size="16" letter-spacing="2">LEARNING  ·  BUILDING  ·  GROWING</text>
+<!-- stylized girl programmer -->
+<circle cx="884" cy="119" r="55" fill="#E8AFC3"/><path d="M829 119q-8-72 57-78 67 8 61 85l-18-27q-30 12-75-4l-17 24z" fill="#26121F"/><path d="M842 145q42 24 84-1l27 86H815z" fill="#C8759A"/><path d="M852 122q12-8 23 0M895 122q12-8 23 0" stroke="#4A2337" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M870 147q17 14 34 0" stroke="#9A4568" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M823 228h132l38 48H785z" fill="#F1C4D5"/><rect x="843" y="232" width="92" height="57" rx="7" fill="#25131F" stroke="#E8AFC3" stroke-width="4"/><path d="M856 251h30m-30 10h48m-48 10h37" stroke="#E8AFC3" stroke-width="3" stroke-linecap="round"/>
+<path d="M1000 92l9 18 20 3-15 14 4 20-18-10-18 10 4-20-15-14 20-3z" fill="#E8AFC3" opacity=".8"/>
+</svg>
