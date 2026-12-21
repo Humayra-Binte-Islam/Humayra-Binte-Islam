@@ -1,140 +1,50 @@
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=280&color=0:1D0C17,25:40182D,55:702D4C,80:A64F73,100:DDA5BC&text=Humayra%20Binte%20Islam&fontColor=FFF5F8&fontSize=48&fontAlignY=40&desc=COMPUTER%20SCIENCE%20%26%20ENGINEERING%20%7C%20EAST%20WEST%20UNIVERSITY&descAlignY=62&descSize=13&descColor=F8DFE9&animation=fadeIn" width="100%" alt="Burgundy header"/>
+<img src="https://raw.githubusercontent.com/Humayra-Binte-Islam/Humayra-Binte-Islam/main/assets/profile/hero.svg" width="100%" alt="Burgundy profile hero"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Georgia&weight=500&size=21&duration=2800&pause=900&color=E8B5CA&center=true&vCenter=true&width=650&height=45&lines=Computer+Science+%26+Engineering+Student;Exploring+Computer+Science;Learning+Today%2C+Building+Tomorrow" alt="Introduction"/>
-
-<br/>
 
 <img src="https://komarev.com/ghpvc/?username=Humayra-Binte-Islam&label=PROFILE+VISITORS&color=702D4C&style=for-the-badge" alt="Profile visitors"/>
 
 </div>
 
----
+<br/>
 
 <div align="center">
-
-# ABOUT ME
-
+<img src="https://raw.githubusercontent.com/Humayra-Binte-Islam/Humayra-Binte-Islam/main/assets/profile/about.svg" width="100%" alt="About me"/>
 </div>
 
-<div align="center">
-
-<table>
-<tr>
-<td bgcolor="#351827">
-
-<p align="center">
 <br/>
-Hello! I'm <b>Humayra Binte Islam</b>, a Computer Science & Engineering student at <b>East West University</b>.
-<br/><br/>
-I'm passionate about exploring computer science, understanding programming concepts, and developing my problem-solving abilities. I enjoy learning through practical projects and continuously expanding my knowledge.
-<br/><br/>
-🎓 <b>East West University</b><br/>
-Computer Science & Engineering · 4th Semester
-<br/><br/>
-</p>
 
-</td>
-</tr>
-</table>
-
+<div align="center">
+<img src="https://raw.githubusercontent.com/Humayra-Binte-Islam/Humayra-Binte-Islam/main/assets/profile/technologies.svg" width="100%" alt="Technologies"/>
+<img src="https://skillicons.dev/icons?i=c,java,html&theme=dark" height="65" alt="C Java HTML"/>
 </div>
 
----
+<br/>
 
 <div align="center">
-
-# TECHNOLOGIES
-
+<img src="https://raw.githubusercontent.com/Humayra-Binte-Islam/Humayra-Binte-Islam/main/assets/profile/tools.svg" width="100%" alt="Development tools"/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" height="55" alt="Git GitHub VS Code"/>
 <br/>
-
-<img src="https://skillicons.dev/icons?i=c,java,html&theme=dark" height="85" alt="C Java HTML"/>
-
-<br/><br/>
-
-# DEVELOPMENT TOOLS
-
-<br/>
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" height="75" alt="Git GitHub VS Code"/>
-
-<br/><br/>
-
 <img src="https://img.shields.io/badge/CODE%3A%3ABLOCKS-51243D?style=for-the-badge&logo=codeblocks&logoColor=F8EAF0"/>
 <img src="https://img.shields.io/badge/APACHE%20NETBEANS-873E60?style=for-the-badge&logo=apachenetbeanside&logoColor=white"/>
-
 </div>
 
----
+<br/>
 
 <div align="center">
-
-# CURRENTLY PURSUING
-
-<table>
-<tr>
-<td bgcolor="#40182D" align="center">
-
-<br/>
-
-<img src="https://img.shields.io/badge/HARVARD-FFFFFF?style=for-the-badge&logo=edx&logoColor=8B1E3F"/>
-
-# CS50x
-
-### INTRODUCTION TO COMPUTER SCIENCE
-
-<br/>
-
-Currently pursuing Harvard University's CS50x, exploring computer science fundamentals, programming, computational thinking, and problem-solving through hands-on learning.
-
-<br/>
-
+<img src="https://raw.githubusercontent.com/Humayra-Binte-Islam/Humayra-Binte-Islam/main/assets/profile/learning.svg" width="100%" alt="Currently pursuing Harvard CS50x"/>
+<br/><br/>
 <a href="https://cs50.harvard.edu/x/">
 <img src="https://img.shields.io/badge/EXPLORE%20CS50x-E8B5CA?style=for-the-badge&logo=edx&logoColor=24121F"/>
 </a>
-
-<br/><br/>
-
-</td>
-</tr>
-</table>
-
 </div>
 
----
+<br/>
 
 <div align="center">
-
-# CURRENT FOCUS
-
-<table>
-<tr>
-<td bgcolor="#351827" align="center">
-
-<br/>
-
-# DATA STRUCTURES
-
-# &
-
-# ALGORITHMS
-
-<br/>
-
-### Strengthening problem-solving and computational thinking.
-
-<br/>
-
-Exploring how data is organized, processed, and used to develop efficient solutions.
-
-<br/><br/>
-
-</td>
-</tr>
-</table>
-
+<img src="https://raw.githubusercontent.com/Humayra-Binte-Islam/Humayra-Binte-Islam/main/assets/profile/focus.svg" width="100%" alt="Current focus"/>
 </div>
 
 ---
@@ -256,4 +166,3 @@ A Java-based university project developed as part of my programming practice.
 ### Thank you for visiting my GitHub profile!
 
 </div>
-
