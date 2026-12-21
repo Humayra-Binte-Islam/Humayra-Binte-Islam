@@ -1,25 +1,67 @@
 
-<!-- =====================================================
-     HUMAYRA BINTE ISLAM | GITHUB PROFILE
-     THEME: BURGUNDY × PINK × LAVENDER × CYAN
-====================================================== -->
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=venom&height=280&color=0:24121F,25:51243D,55:873E60,80:B76B83,100:E0A6BD&text=Humayra%20Binte%20Islam&fontColor=FFF3F7&fontSize=48&fontAlignY=42&desc=COMPUTER%20SCIENCE%20%26%20ENGINEERING%20%7C%20EAST%20WEST%20UNIVERSITY&descAlignY=63&descSize=13&descColor=F3D8E3&animation=fadeIn" width="100%" alt="Burgundy profile banner"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Georgia&weight=500&size=20&duration=2800&pause=900&color=E6B5CB&center=true&vCenter=true&width=650&height=45&lines=Computer+Science+%26+Engineering+Student;Exploring+the+World+of+Computer+Science;Learning+Today%2C+Building+Tomorrow" alt="Typing animation"/>
+
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=Humayra-Binte-Islam&label=PROFILE+VISITORS&color=873E60&style=for-the-badge" alt="Profile visitors"/>
+
+</div>
+
+---
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=260&color=0:26152E,25:642D55,55:B34D83,80:7967C7,100:42B8C5&text=Humayra%20Binte%20Islam&fontColor=FFFFFF&fontSize=43&fontAlignY=42&desc=Turning%20curiosity%20into%20code%20%7C%20CSE%20Student&descAlignY=62&descSize=15&animation=fadeIn" width="100%" alt="Profile banner"/>
+# ✦ ABOUT ME ✦
 
-<br/>
+</div>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2500&pause=900&color=CB75B6&center=true&vCenter=true&width=650&height=50&lines=Hello%2C+World!+%F0%9F%91%8B;Computer+Science+%26+Engineering+Student;Exploring+the+World+of+Computer+Science;Currently+Learning+Data+Structures;On+My+CS50x+Journey+%F0%9F%9A%80;Building+Ideas+One+Line+at+a+Time" alt="Typing SVG"/>
+Hello! I'm **Humayra Binte Islam**, a Computer Science & Engineering student at **East West University**.
 
-<br/>
+I'm passionate about exploring computer science, understanding programming concepts, and developing my problem-solving abilities. I enjoy learning through practical projects and continuously expanding my knowledge.
 
-<a href="https://github.com/Humayra-Binte-Islam">
-<img src="https://komarev.com/ghpvc/?username=Humayra-Binte-Islam&label=PROFILE+VIEWS&color=BA5C9B&style=for-the-badge" alt="Profile views"/>
-</a>
+🎓 **East West University** · Computer Science & Engineering · 4th Semester
 
-<a href="https://github.com/Humayra-Binte-Islam?tab=repositories">
-<img src="https://img.shields.io/badge/Explore-My%20Repositories-7256C7?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"/>
+---
+
+<div align="center">
+
+# ✦ TECHNOLOGIES ✦
+
+<img src="https://skillicons.dev/icons?i=c,java,html&theme=dark" height="75" alt="C Java HTML"/>
+
+<br/><br/>
+
+# ✦ DEVELOPMENT TOOLS ✦
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" height="65" alt="Git GitHub VS Code"/>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/Code%3A%3ABlocks-6C3453?style=for-the-badge&logo=codeblocks&logoColor=white"/>
+<img src="https://img.shields.io/badge/Apache%20NetBeans-873E60?style=for-the-badge&logo=apachenetbeanside&logoColor=white"/>
+
+</div>
+
+---
+
+<div align="center">
+
+# ✦ CURRENTLY PURSUING ✦
+
+<img src="https://img.shields.io/badge/HARVARD-8B1E3F?style=for-the-badge&logo=harvard&logoColor=white"/>
+
+## HARVARD CS50x
+
+### Introduction to Computer Science
+
+Currently pursuing Harvard University's CS50x, exploring computer science fundamentals, programming, computational thinking, and problem-solving through hands-on learning.
+
+<a href="https://cs50.harvard.edu/x/">
+<img src="https://img.shields.io/badge/EXPLORE%20CS50x-24121F?style=for-the-badge&logo=edx&logoColor=white"/>
 </a>
 
 </div>
@@ -28,116 +70,46 @@
 
 <div align="center">
 
-### ✦ A LITTLE ABOUT ME ✦
+# ✦ CURRENT FOCUS ✦
 
-**Computer Science & Engineering Student | East West University**
+<img src="https://skillicons.dev/icons?i=python&theme=dark" height="0" alt=""/>
+
+## DATA STRUCTURES & ALGORITHMS
+
+**Building a stronger foundation in problem-solving and computational thinking.**
+
+Exploring how data is organized, processed, and used to develop efficient solutions.
 
 </div>
 
-Hi! I'm **Humayra Binte Islam**, a CSE student who enjoys exploring programming, understanding how things work, and turning ideas into practical projects.
+---
 
-I believe every new concept is another opportunity to build something better. My journey is currently focused on strengthening my computer science fundamentals and developing problem-solving skills.
+<div align="center">
+
+# ✦ FEATURED PROJECTS ✦
+
+*University projects and programming work*
+
+</div>
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-**🎓 EDUCATION**
-
-- University: East West University
-- Department: Computer Science & Engineering
-- Current semester: 4th
-
-**💻 MY INTERESTS**
-
-- Programming & Problem Solving
-- Software Development
-- Computer Science Fundamentals
-- Learning by Building Projects
-
-</td>
-<td width="50%" valign="top">
-
-**🚀 CURRENT JOURNEY**
-
-- 📚 Course: Harvard CS50x
-- 🧠 Focus: Data Structures
-- 💡 Exploring: Algorithms & Logic
-- 🛠️ Practicing: Programming Projects
-
-**🌱 MY MINDSET**
-
-- Learn something new
-- Understand the logic
-- Practice through projects
-- Improve continuously
-
-</td>
-</tr>
-</table>
-
----
-
 <div align="center">
 
-## 🪄 MY TECH STACK
+### 💊 Pharmacy Management System
 
-*Tools and languages I've worked with*
-
-### Programming Languages
-
-<img src="https://skillicons.dev/icons?i=c,java,html&theme=dark" alt="C Java HTML"/>
-
-### Tools & Platforms
-
-<img src="https://skillicons.dev/icons?i=github,git,vscode&theme=dark" alt="GitHub Git VS Code"/>
+<img src="https://img.shields.io/badge/C-873E60?style=flat-square&logo=c&logoColor=white"/>
 
 </div>
 
----
-
-## 🧭 CURRENT LEARNING MAP
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/CS50x-ONGOING-9B59B6?style=for-the-badge&logo=edx&logoColor=white"/>
-<img src="https://img.shields.io/badge/DATA%20STRUCTURES-CURRENT%20FOCUS-E056A0?style=for-the-badge&logo=thealgorithms&logoColor=white"/>
-
-</div>
-
-| Learning Area | Status |
-|:---|:---|
-| C Programming | Familiar |
-| Java & OOP | Familiar |
-| HTML | Familiar |
-| Harvard CS50x | Currently pursuing |
-| Data Structures | Current focus |
-| Algorithms | Exploring |
-
----
-
-## 🏗️ PROJECT SHOWCASE
-
-*Some things I've built along my programming journey.*
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-<h3 align="center">💊 Pharmacy Management System</h3>
-
-<div align="center">
-<img src="https://img.shields.io/badge/C-Programming-8B5CF6?style=flat-square&logo=c&logoColor=white"/>
-</div>
-
-A C programming project based on pharmacy management.
-
-**Focus:** Programming logic and management system concepts.
+A C programming project focused on pharmacy management and programming logic.
 
 <div align="center">
 
 <a href="https://github.com/Humayra-Binte-Islam/C-Programming-Practice/tree/main/Pharmacy-Management-System">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-6D3B91?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-B76B83?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </div>
@@ -145,20 +117,20 @@ A C programming project based on pharmacy management.
 </td>
 <td width="50%" valign="top">
 
-<h3 align="center">🕸️ Undirected Graph Analysis</h3>
-
 <div align="center">
-<img src="https://img.shields.io/badge/C-Programming-8B5CF6?style=flat-square&logo=c&logoColor=white"/>
+
+### 🕸️ Undirected Graph Analysis
+
+<img src="https://img.shields.io/badge/C-873E60?style=flat-square&logo=c&logoColor=white"/>
+
 </div>
 
-A C programming project exploring undirected graph concepts.
-
-**Focus:** Graph representation and analysis.
+A C programming project exploring undirected graph concepts and analysis.
 
 <div align="center">
 
 <a href="https://github.com/Humayra-Binte-Islam/C-Programming-Practice/tree/main/Undirected-Graph-Analysis">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-6D3B91?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-B76B83?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </div>
@@ -166,22 +138,18 @@ A C programming project exploring undirected graph concepts.
 </td>
 </tr>
 <tr>
-<td colspan="2" valign="top">
-
-<h3 align="center">🅿️ EWU Parking Lot Management System</h3>
+<td colspan="2">
 
 <div align="center">
-<img src="https://img.shields.io/badge/JAVA-Programming-E056A0?style=flat-square&logo=openjdk&logoColor=white"/>
-</div>
 
-A Java-based project developed as part of my university programming work.
+### 🅿️ EWU Parking Lot Management System
 
-**Focus:** Java programming and application development.
+<img src="https://img.shields.io/badge/JAVA-873E60?style=flat-square&logo=openjdk&logoColor=white"/>
 
-<div align="center">
+A Java-based university project developed as part of my programming practice.
 
 <a href="https://github.com/Humayra-Binte-Islam/Java-Programming-Practice/tree/main/EWU-Parking-Lot-Management-System">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-6D3B91?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-B76B83?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </div>
@@ -192,31 +160,29 @@ A Java-based project developed as part of my university programming work.
 
 ---
 
-## 📊 GITHUB ANALYTICS
-
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Humayra-Binte-Islam&show_icons=true&hide_border=true&rank_icon=github&bg_color=171321&title_color=E6A5D2&text_color=E8DDF0&icon_color=BA78D0&ring_color=E056A0" alt="GitHub Stats"/>
+# ✦ GITHUB STATISTICS ✦
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Humayra-Binte-Islam&layout=compact&hide_border=true&langs_count=8&bg_color=171321&title_color=E6A5D2&text_color=E8DDF0" alt="Top Languages"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Humayra-Binte-Islam&show_icons=true&hide_border=true&rank_icon=github&bg_color=24121F&title_color=E6B5CB&text_color=F4E5EC&icon_color=B76B83&ring_color=E0A6BD" alt="GitHub Statistics"/>
 
-<br/><br/>
-
-<img width="70%" src="https://streak-stats.demolab.com?user=Humayra-Binte-Islam&theme=midnight-purple&hide_border=true&background=171321&ring=E056A0&fire=F5A6C8&currStreakLabel=E6A5D2" alt="GitHub Streak"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Humayra-Binte-Islam&layout=compact&hide_border=true&langs_count=6&bg_color=24121F&title_color=E6B5CB&text_color=F4E5EC" alt="Top Languages"/>
 
 <br/><br/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=Humayra-Binte-Islam&theme=dracula&no-frame=true&no-bg=true&margin-w=8&column=4" width="95%" alt="GitHub Trophies"/>
+<img width="75%" src="https://streak-stats.demolab.com?user=Humayra-Binte-Islam&theme=dark&hide_border=true&background=24121F&ring=E0A6BD&fire=B76B83&currStreakLabel=E6B5CB" alt="GitHub Streak"/>
+
+<br/><br/>
+
+<img src="https://github-profile-trophy.vercel.app/?username=Humayra-Binte-Islam&theme=darkhub&no-frame=true&no-bg=true&margin-w=10&column=4" width="95%" alt="GitHub Trophies"/>
 
 </div>
 
 ---
 
-## 🐍 MY CONTRIBUTION JOURNEY
-
 <div align="center">
 
-*Every contribution is a little step forward.*
+# ✦ CONTRIBUTION JOURNEY ✦
 
 <img src="https://raw.githubusercontent.com/Humayra-Binte-Islam/Humayra-Binte-Islam/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake"/>
 
@@ -224,51 +190,11 @@ A Java-based project developed as part of my university programming work.
 
 ---
 
-## 📁 EXPLORE MY REPOSITORIES
-
 <div align="center">
 
-<a href="https://github.com/Humayra-Binte-Islam/C-Programming-Practice">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Humayra-Binte-Islam&repo=C-Programming-Practice&theme=dracula&hide_border=true" width="49%" alt="C Programming Repository"/>
-</a>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24121F,35:51243D,70:873E60,100:B76B83&height=150&section=footer&text=Learning%20%7C%20Building%20%7C%20Growing&fontColor=F8EAF0&fontSize=22&fontAlignY=65" width="100%" alt="Burgundy footer"/>
 
-<a href="https://github.com/Humayra-Binte-Islam/Java-Programming-Practice">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Humayra-Binte-Islam&repo=Java-Programming-Practice&theme=dracula&hide_border=true" width="49%" alt="Java Programming Repository"/>
-</a>
-
-</div>
-
----
-
-## 💭 A DEVELOPER'S NOTE
-
-<div align="center">
-
-> "The best way to understand something is to build it, break it, and learn why it works."
-
-**Currently in my learning era. Always curious. Always building.**
-
-<img src="https://img.shields.io/badge/STATUS-LEARNING%20%26%20GROWING-C45AA0?style=for-the-badge&logo=rocket&logoColor=white"/>
-
-</div>
-
----
-
-<div align="center">
-
-### 🌷 THANK YOU FOR VISITING!
-
-If you're interested in my work, feel free to explore my repositories.
-
-<a href="https://github.com/Humayra-Binte-Islam">
-<img src="https://img.shields.io/badge/LET'S%20CONNECT-My%20GitHub-9B59B6?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:42B8C5,35:7967C7,70:B34D83,100:26152E&height=120&section=footer" width="100%" alt="Footer"/>
-
-<sub>Made with curiosity, code, and a little creativity. ✨</sub>
+**Thank you for visiting my GitHub profile!**
 
 </div>
 
